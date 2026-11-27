@@ -86,6 +86,13 @@ It bundles [go-steam](https://github.com/BirknerAlex/go-steam) by Alexander Birk
 
 Third-party notices and the full licence texts are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
-## <a href="https://ko-fi.com/shplash"><img src="https://img.shields.io/badge/Support-ko--fi-FF5E5B?style=for-the-badge" alt="Support"></a>
+## Support
 
-If ModShelf has been useful to you, you can support its development as well as future projects.
+<p align="left">
+  <a href="https://ko-fi.com/shplash">
+    <img src="https://img.shields.io/badge/ko--fi-Support-FF5E5B?style=for-the-badge" alt="Support on Ko-fi">
+  </a>
+</p>
+
+Support this projects development as well as future projects :)
+
