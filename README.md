@@ -29,8 +29,6 @@
 
   <br>
 
-  <a href="https://github.com/shplash/ModShelf/issues">
-    <img src="https://img.shields.io/github/issues/shplash/ModShelf?style=for-the-badge&label=open%20issues&color=6E7681">
   </a>
 </p>
 
